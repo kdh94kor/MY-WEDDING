@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { ZoomGuard } from "@/components/ZoomGuard";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -29,6 +30,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen bg-[#f6f3ee] text-[#2f2a25] antialiased">
+        <ZoomGuard />
         {children}
       </body>
     </html>
